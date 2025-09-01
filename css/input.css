@@ -1,0 +1,37 @@
+.input-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 50px;
+}
+
+.input-text {
+  display: inline-block;
+  font-weight: bold;
+  margin-right: 15px;
+}
+
+.input-date {
+  height: 40px;
+  margin-top: 5px;
+  margin-right: 19px;
+}
+
+.input-todo {
+  margin-right: 20px;
+  width: 400px;
+  height: 20px;
+  padding: 10px;
+  margin-top: 5px;
+}
+
+.input-button {
+  height: 44px;
+  margin-top: 4px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.input-button:hover {
+  color: green;
+}

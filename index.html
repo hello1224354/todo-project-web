@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TODO</title>
+
+    <link rel="stylesheet" href="css/header.css" />
+    <link rel="stylesheet" href="css/body.css" />
+    <link rel="stylesheet" href="css/input.css" />
+    <link rel="stylesheet" href="css/list.css" />
+  </head>
+  <body>
+    <header class="header">TODO LIST</header>
+
+    <div class="input-container">
+      <p class="input-text">Nhập công việc vào đây:</p>
+      <input
+        type="text"
+        name="input-todo"
+        id="input-todo"
+        class="input-todo js-input-todo"
+        placeholder="VD: làm việc nhà, nấu ăn, ..."
+      />
+      <input type="date" class="input-date js-input-date" />
+      <button class="input-button js-input-button">Xác nhận</button>
+    </div>
+
+    <div class="list-container js-list-container"></div>
+
+    <script type="module" src="js/list.js"></script>
+  </body>
+</html>

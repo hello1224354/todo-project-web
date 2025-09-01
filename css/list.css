@@ -1,0 +1,28 @@
+.list-row {
+  display: grid;
+  grid-template-columns: 100px 1fr 40px;
+  align-items: center;
+  justify-items: center;
+  margin-bottom: 20px;
+}
+
+.date {
+  font-weight: bold;
+  color: rgb(33, 23, 17);
+}
+
+.todo {
+  font-style: italic;
+  font-weight: bold;
+  color: rgb(217, 86, 38);
+}
+
+.remove-button {
+  height: 40px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.remove-button:hover {
+  color: red;
+}
